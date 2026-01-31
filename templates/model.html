@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Head Pose Detection</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #0f172a;
+            text-align: center;
+        }
+
+        .header {
+            background: #22c55e;
+            padding: 30px 60px;
+            display: flex;
+            justify-content: flex-end; 
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            color: #ffffff;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 100px 20px 60px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 35px;
+            color: #334155;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: 700;
+            border: none;
+            border-radius: 10px;
+            background: #22c55e;
+            color: #ffffff;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #16a34a;
+        }
+       
+.footer {
+    background: #22c55e;
+    text-align: center;
+    padding: 12px 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.footer p {
+    margin: 0;
+    color: #ffffff; 
+}
+
+        @media(max-width: 768px) {
+            h1 {
+                font-size: 34px;
+            }
+            button {
+                font-size: 16px;
+                padding: 12px 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/model">Model</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</div>
+
+
+<div class="container">
+    <h1>Head Pose Detection</h1>
+    <p>
+        Click the button below to start webcam head pose detection.<br><br>
+        Press <b>ESC</b> to exit the camera.
+    </p>
+
+    <form action="/start_detection" method="get">
+        <button type="submit">Detect Pose</button>
+    </form>
+</div>
+
+<footer class="footer">
+    <p>© 2026 Head Pose Detection Project | Built using OpenCV</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #0f172a;
+        }
+
+       
+        .header {
+    background: #22c55e;
+    padding: 30px 60px;
+    display: flex;
+    justify-content: flex-end; 
+}
+
+    
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 20px 80px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin: 40px 0 12px;
+        }
+
+        p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #334155;
+        }
+
+  
+        .section-box {
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 16px;
+            background: #f8fafc;
+            max-width: 800px;
+        }
+
+       
+        .technologies img {
+            width: 55px;
+            height: 55px;
+            margin: 12px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .technologies img:hover {
+            transform: scale(1.15);
+        }
+
+    
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .member {
+            background: #ffffff;
+            border: 2px solid #22c55e;
+            border-radius: 16px;
+            width: 160px;
+            padding: 15px;
+            transition: transform 0.3s;
+        }
+
+        .member:hover {
+            transform: translateY(-6px);
+        }
+
+        .member img {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        .member h3 {
+            font-size: 15px;
+            margin: 6px 0 2px;
+        }
+
+        .member p {
+            font-size: 13px;
+            margin: 0;
+            color: #475569;
+        }
+
+.footer {
+    background: #22c55e;
+    text-align: center;
+    padding: 12px 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.footer p {
+    margin: 0;
+    color: #ffffff; /* FORCE white text */
+}
+
+
+        @media(max-width:768px) {
+            h1 { font-size: 32px; }
+            h2 { font-size: 24px; }
+            .member { width: 140px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/model">Model</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</div>
+
+
+
+<div class="container">
+    <h1>About Us</h1>
+    <p>
+        Welcome to our Head Pose Detection project! This web application leverages
+        machine learning to detect head movements in real time, enabling intuitive
+        and interactive human-computer interaction.
+    </p>
+
+    <div class="section-box">
+        <h2>Our Mission</h2>
+        <p>
+            To develop a real-time head pose detection system that enables intuitive and natural human-computer interaction, 
+            empowering immersive gaming experiences, enhancing accessibility for individuals with disabilities, 
+            improving safety and attention monitoring systems, 
+            and supporting next-generation applications in healthcare, robotics, and extended reality environments.
+        </p>
+    </div>
+
+    <div class="section-box technologies">
+        <h2>Technologies Used</h2>
+        <div>
+            <img src="static/Python.jpg" alt="Python">
+            <img src="static/OpenCV.png" alt="OpenCV">
+            <img src="static/Mediapipe.png" alt="MediaPipe">
+            <img src="static/Flask.png" alt="Flask">
+            <img src="static/HTML.png" alt="HTML">
+            <img src="static/CSS.png" alt="CSS">
+        </div>
+    </div>
+
+    <h2>Meet the Team</h2>
+    <div class="team">
+        <div class="member">
+            <img src="static/Prasanna.jpg">
+            <h3>Prasanna</h3>
+            <p>Lead Developer</p>
+        </div>
+        <div class="member">
+            <img src="static/Sathyasai.jpeg">
+            <h3>Sathyasai</h3>
+            <p>ML Developer</p>
+        </div>
+        <div class="member">
+            <img src="static/tripura.jpg">
+            <h3>Tripura</h3>
+            <p>Frontend</p>
+        </div>
+        <div class="member">
+            <img src="static/vardhini.jpg">
+            <h3>Vardhini</h3>
+            <p>Backend</p>
+        </div>
+        <div class="member">
+            <img src="static/sandhya.jpg">
+            <h3>Sandhya</h3>
+            <p>Documentation</p>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>© 2026 Head Pose Detection Project | Built using OpenCV</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #0f172a;
+        }
+
+        
+        .header {
+            background: #22c55e;
+            padding: 30px 60px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            color: #ffffff;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+       
+        .main-box {
+            display: flex;
+            max-width: 1200px;
+            margin: auto;
+            padding: 70px 40px 80px;
+            gap: 40px;
+        }
+
+        .left-box,
+        .right-box {
+            flex: 1;
+        }
+
+        .left-box h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .left-box p {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #334155;
+        }
+
+        .left-box i {
+            color: #22c55e;
+            margin-right: 10px;
+        }
+
+        .left-box a {
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+       
+        .right-box form {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 16px;
+            max-width: 420px;
+            border: 2px solid #22c55e;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #cbd5f5;
+            font-size: 15px;
+        }
+
+        form input:focus,
+        form textarea:focus {
+            outline: none;
+            border-color: #22c55e;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            background: #22c55e;
+            color: white;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #16a34a;
+        }
+       
+.footer {
+    background: #22c55e;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            .main-box {
+                flex-direction: column;
+                padding: 50px 20px;
+            }
+
+            .header {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/model">Model</a>
+        <a href="/about">Contact</a>
+    </nav>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-box">
+
+    <div class="left-box">
+        <h1>Contact Us</h1>
+
+        <p>
+            We would love to hear from you.<br><br>
+            For any queries or support, reach out:
+        </p>
+
+        <p>
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:sathyasaidarla11@gmail.com">
+                sathyasaidarla11@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <i class="fas fa-phone"></i>
+            +91 7386714424
+        </p>
+    </div>
+
+    <div class="right-box">
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    fetch("https://script.google.com/macros/s/AKfycbyqIz7T8gQ6oKhbASzA1k-1MsvRFYRqOQSwgDxSc0kjgoFc-CM9TJDwjVU-xnb-WCTm/exec", {
+        method: "POST",
+        body: formData
+    })
+    .then(res => res.text())
+    .then(() => {
+        alert("Message sent successfully!");
+        this.reset();
+    })
+    .catch(err => {
+        alert("Error sending message. Please try again.");
+        console.error(err);
+    });
+});
+</script>
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Head Pose Detection Project | Built using OpenCV</p>
+</footer>
+
+</body>
+</html>

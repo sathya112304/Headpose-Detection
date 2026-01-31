@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Headpose Detection</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+        }
+        .header {
+    background: #22c55e;
+    padding: 10px 40px;   /* reduced vertical padding */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+        /* Logo + project name */
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-section img {
+    width: 70px;
+    height: 70px;
+}
+
+        .project-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        /* Navbar */
+        nav a {
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+ 
+        .content {
+            padding: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .left-img {
+            width: 45%;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .title {
+            max-width: 45%;
+            font-size: 40px;
+            font-weight: 700;
+            line-height: 1.2;
+            color: #0f172a;
+        }
+
+.output-heading {
+    max-width: 1200px;
+    margin: 40px auto 10px;
+    padding: 0 50px;
+    text-align: left;
+}
+
+.output-heading h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.output-heading p {
+    font-size: 14px;
+    color: #475569;
+    margin: 0;
+}
+
+
+        .containers {
+            padding: 40px 50px 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .box {
+            border: 2px solid #22c55e;
+            border-radius: 14px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .box:hover {
+            transform: translateY(-6px);
+        }
+
+        .box img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+
+        .box h3 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+.footer {
+    background: #22c55e;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+        @media(max-width: 768px) {
+            .content {
+                flex-direction: column;
+                gap: 30px;
+                text-align: center;
+            }
+
+            .left-img,
+            .title {
+                max-width: 100%;
+                width: 100%;
+            }
+
+            .title {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+<div class="header">
+    <div class="logo-section">
+    <img src="static/logo.png" alt="Project Logo">
+    <span class="project-name">Headpose Detection</span>
+</div>
+
+
+
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/model">Model</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</div>
+
+
+<div class="content">
+    <img class="left-img" src="static/Homepage_pic.jpg" alt="Headpose Detection">
+
+    <div class="title">
+        Headpose Detection <br>
+        through <br>
+        Voice Instruction
+    </div>
+</div>
+<div class="output-heading">
+    <h2>Model Output Based on Head Pose</h2>
+    <p>The poses that are detected by the model</p>
+</div>
+
+
+
+<div class="containers">
+    <div class="box">
+        <img src="static\right.png">
+        <h3>Turned Right</h3>
+    </div>
+
+    <div class="box">
+        <img src="static\left.png">
+        <h3>Turned Left</h3>
+    </div>
+
+    <div class="box">
+        <img src="static/up.png">
+        <h3>Looking Up</h3>
+    </div>
+
+    <div class="box">
+        <img src="static/down.png">
+        <h3>Looking Down</h3>
+    </div>
+
+    <div class="box">
+        <img src="static/straight.png">
+        <h3>Looking Straight</h3>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>© 2026 Head Pose Detection Project | Built using OpenCV</p>
+</footer>
+
+</body>
+</html>
